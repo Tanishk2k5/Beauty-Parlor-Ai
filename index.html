@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gilded Grace Reserve</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="badge">
+                <span class="sparkle">✨</span> Skip the Queue — Book Instantly
+            </div>
+
+            <h1 class="headline">
+                Where Beauty<br>
+                <em>Meets Elegance</em>
+            </h1>
+
+            <p class="sub-headline">
+                Premium hair, skin, bridal & nail services crafted for<br class="desktop-br">
+                the modern Indian woman. Walk in gorgeous, walk out<br class="desktop-br">
+                glowing.
+            </p>
+
+            <div class="hero-actions">
+                <button class="btn btn-primary" id="bookNowBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    Book Now
+                </button>
+                <button class="btn btn-secondary" id="viewWaitTimesBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    View Wait Times
+                </button>
+            </div>
+
+            <div class="trust-indicators">
+                <div class="status">
+                    <span class="status-dot"></span>
+                    Open Now · 10 AM – 8 PM
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span> 4.9 Rating
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <h2 class="section-title">Crafted for Your <em>Radiance</em></h2>
+        <p class="section-subtitle">From quick touch-ups to full bridal transformations — we've<br class="desktop-br">
+            got every look covered.</p>
+
+        <div class="services-grid">
+            <!-- Card 1: Hair -->
+            <div class="service-card">
+                <div class="card-header">
+                    <span class="card-icon">✂️</span>
+                    <button class="arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></button>
+                </div>
+                <h3 class="card-title">Hair</h3>
+                <ul class="service-list">
+                    <li>Haircut & Styling</li>
+                    <li>Hair Smoothing</li>
+                    <li>Keratin Treatment</li>
+                    <li>Hair Colour</li>
+                </ul>
+                <div class="more-link">+1 more</div>
+                <div class="card-footer">
+                    <div class="time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg> 30 min – 3 hrs</div>
+                    <div class="price">From ₹299</div>
+                </div>
+            </div>
+
+            <!-- Card 2: Skin -->
+            <div class="service-card">
+                <div class="card-header">
+                    <span class="card-icon">✨</span>
+                    <button class="arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></button>
+                </div>
+                <h3 class="card-title">Skin</h3>
+                <ul class="service-list">
+                    <li>Facial</li>
+                    <li>Cleanup</li>
+                    <li>De-Tan</li>
+                    <li>Chemical Peel</li>
+                </ul>
+                <div class="more-link">+1 more</div>
+                <div class="card-footer">
+                    <div class="time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg> 20 min – 1.5 hrs</div>
+                    <div class="price">From ₹199</div>
+                </div>
+            </div>
+
+            <!-- Card 3: Bridal -->
+            <div class="service-card">
+                <div class="card-header">
+                    <span class="card-icon">👰‍♀️</span>
+                    <button class="arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></button>
+                </div>
+                <h3 class="card-title">Bridal</h3>
+                <ul class="service-list">
+                    <li>Bridal Makeup</li>
+                    <li>Engagement Look</li>
+                    <li>Mehendi</li>
+                    <li>Pre-Bridal Package</li>
+                </ul>
+                <div class="more-link">+1 more</div>
+                <div class="card-footer">
+                    <div class="time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg> 2 – 5 hrs</div>
+                    <div class="price">From ₹4,999</div>
+                </div>
+            </div>
+
+            <!-- Card 4: Nails -->
+            <div class="service-card">
+                <div class="card-header">
+                    <span class="card-icon">💅</span>
+                    <button class="arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></button>
+                </div>
+                <h3 class="card-title">Nails</h3>
+                <ul class="service-list">
+                    <li>Manicure</li>
+                    <li>Pedicure</li>
+                    <li>Gel Nails</li>
+                    <li>Nail Art</li>
+                </ul>
+                <div class="more-link">+1 more</div>
+                <div class="card-footer">
+                    <div class="time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg> 30 min – 1.5 hrs</div>
+                    <div class="price">From ₹249</div>
+                </div>
+            </div>
+
+            <!-- Card 5: Waxing -->
+            <div class="service-card">
+                <div class="card-header">
+                    <span class="card-icon">🌸</span>
+                    <button class="arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></button>
+                </div>
+                <h3 class="card-title">Waxing</h3>
+                <ul class="service-list">
+                    <li>Full Body</li>
+                    <li>Arms & Legs</li>
+                    <li>Underarms</li>
+                    <li>Upper Lip</li>
+                </ul>
+                <div class="more-link">+1 more</div>
+                <div class="card-footer">
+                    <div class="time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg> 15 min – 1.5 hrs</div>
+                    <div class="price">From ₹99</div>
+                </div>
+            </div>
+
+            <!-- Card 6: Threading -->
+            <div class="service-card">
+                <div class="card-header">
+                    <span class="card-icon">🪡</span>
+                    <button class="arrow-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></button>
+                </div>
+                <h3 class="card-title">Threading</h3>
+                <ul class="service-list">
+                    <li>Eyebrows</li>
+                    <li>Upper Lip</li>
+                    <li>Full Face</li>
+                    <li>Forehead</li>
+                </ul>
+                <div class="more-link">+1 more</div>
+                <div class="card-footer">
+                    <div class="time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg> 5 – 30 min</div>
+                    <div class="price">From ₹30</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scrolldown-indicator">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="7" ry="7"></rect>
+                <line x1="12" y1="6" x2="12" y2="10"></line>
+            </svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" class="arrow-down" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3 class="footer-title">✨ Your Beauty Destination</h3>
+        <p class="footer-hours">Open Mon–Sat 10 AM – 8 PM · Sundays by appointment</p>
+        <p class="footer-copy">© 2026 Beauty Parlour. All rights reserved.</p>
+    </footer>
+
+    <!-- Chat Window -->
+    <div class="chat-container chat-hidden" id="chatContainer">
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <span class="chat-bot-icon">✨</span>
+                <div>
+                    <h4>Grace</h4>
+                    <span class="chat-status">Online</span>
+                </div>
+            </div>
+            <button class="chat-close-btn" id="closeChatBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                Hi there! I'm Grace, your virtual assistant. How can I help you sparkle today? You can ask me about
+                pricing, services, or book an appointment!
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Type your message..." autocomplete="off">
+            <button class="chat-send-btn" id="sendChatBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Chat Button -->
+    <button class="chat-btn" aria-label="Chat with us">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </button>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal">
+            <button class="modal-close" data-target="bookingModal">&times;</button>
+            <h3 class="modal-title">Book an Appointment</h3>
+            <form id="bookingForm" class="modal-form">
+                <div class="form-group">
+                    <label>Select Service</label>
+                    <select required>
+                        <option value="">Choose a service...</option>
+                        <option value="hair">Hair Services</option>
+                        <option value="skin">Skin Services</option>
+                        <option value="bridal">Bridal Packages</option>
+                        <option value="nails">Nail Services</option>
+                        <option value="waxing">Waxing</option>
+                        <option value="threading">Threading</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Date</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Preferred Time Slot</label>
+                    <select required>
+                        <option value="">Choose a time...</option>
+                        <option value="10:00">10:00 AM</option>
+                        <option value="11:30">11:30 AM</option>
+                        <option value="14:00">2:00 PM</option>
+                        <option value="16:30">4:30 PM</option>
+                        <option value="18:00">6:00 PM</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%; margin-top:1rem;">Confirm
+                    Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="availabilityModal">
+        <div class="modal">
+            <button class="modal-close" data-target="availabilityModal">&times;</button>
+            <h3 class="modal-title">Live Availability</h3>
+            <p style="color:var(--text-muted); margin-bottom:1.5rem;">Showing walk-in wait times & available slots for
+                today.</p>
+
+            <div class="slots-container">
+                <div class="slot-item">
+                    <div class="slot-time">10:00 AM</div>
+                    <div class="slot-status status-booked">Booked</div>
+                </div>
+                <div class="slot-item">
+                    <div class="slot-time">11:30 AM</div>
+                    <div class="slot-status status-available">Available</div>
+                </div>
+                <div class="slot-item">
+                    <div class="slot-time">2:00 PM</div>
+                    <div class="slot-status status-available">Available</div>
+                </div>
+                <div class="slot-item">
+                    <div class="slot-time">4:30 PM</div>
+                    <div class="slot-status status-wait">Wait: 15m</div>
+                </div>
+                <div class="slot-item">
+                    <div class="slot-time">6:00 PM</div>
+                    <div class="slot-status status-available">Available</div>
+                </div>
+            </div>
+            <p style="text-align:center; font-size:0.875rem; margin-top:2rem; color:var(--text-muted);">
+                Walk-ins are welcome, but booking avoids the queue.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
